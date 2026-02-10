@@ -1,0 +1,25 @@
+{
+  "totalFound": 3,
+  "timestamp": "2026-02-10T14:09:43.836Z",
+  "url": "https://fa-exki-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs?keyword=Quality&mode=location",
+  "jobs": [
+    {
+      "title": "Senior Quality Engineer",
+      "location": "Hyderabad, Telangana, India",
+      "link": "https://fa-exki-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26446/?keyword=Quality&mode=location",
+      "postedDate": "02/04/2026"
+    },
+    {
+      "title": "Staff Quality Assurance Engineer",
+      "location": "United States",
+      "link": "https://fa-exki-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26531/?keyword=Quality&mode=location",
+      "postedDate": "01/29/2026"
+    },
+    {
+      "title": "Quality Control Auditor I - Seasonal",
+      "location": "Easton, PA, United States",
+      "link": "https://fa-exki-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26481/?keyword=Quality&mode=location",
+      "postedDate": "02/03/2026"
+    }
+  ]
+}
